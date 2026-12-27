@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Hi, I'm Joseph Ye. Computer Science at Northeastern University. Applied AI, software engineering and simulation. A night mountain scene with a snowboarder, a golf green with a flag, and a tennis ball in flight.">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1630"/>
+      <stop offset="0.55" stop-color="#1e3a6e"/>
+      <stop offset="1" stop-color="#6f8fc2"/>
+    </linearGradient>
+    <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#cfdcee"/>
+    </linearGradient>
+    <!-- soft shade behind the text for contrast -->
+    <linearGradient id="shade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b1630" stop-opacity="0.55"/>
+      <stop offset="0.75" stop-color="#0b1630" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#0b1630" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1280" height="360" rx="20"/></clipPath>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .flake { fill: #ffffff; opacity: 0.8; animation: fall 12s linear infinite; }
+      @keyframes fall { from { transform: translateY(-30px); } to { transform: translateY(390px); } }
+      .flag { transform-origin: 1131px 233px; animation: wave 1.8s ease-in-out infinite alternate; }
+      @keyframes wave { from { transform: skewY(-5deg) scaleX(0.94); } to { transform: skewY(4deg) scaleX(1); } }
+      .twinkle { animation: tw 3.5s ease-in-out infinite alternate; }
+      @keyframes tw { from { opacity: 0.35; } to { opacity: 0.9; } }
+      @media (prefers-reduced-motion: reduce) { .flake, .flag, .twinkle { animation: none; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="360" fill="url(#sky)"/>
+
+    <!-- stars -->
+    <g fill="#ffffff">
+      <circle class="twinkle" cx="600" cy="40" r="1.6"/>
+      <circle class="twinkle" cx="650" cy="88" r="1.2" style="animation-delay:-1s"/>
+      <circle class="twinkle" cx="760" cy="34" r="1.4" style="animation-delay:-2s"/>
+      <circle class="twinkle" cx="880" cy="66" r="1.1" style="animation-delay:-0.5s"/>
+      <circle class="twinkle" cx="980" cy="28" r="1.5" style="animation-delay:-1.5s"/>
+      <circle class="twinkle" cx="1210" cy="120" r="1.2" style="animation-delay:-2.5s"/>
+      <circle class="twinkle" cx="1040" cy="96" r="1.3" style="animation-delay:-1.8s"/>
+      <circle class="twinkle" cx="560" cy="130" r="1.1" style="animation-delay:-0.8s"/>
+    </g>
+
+    <!-- moon -->
+    <circle cx="1150" cy="66" r="26" fill="#fdf6e3" opacity="0.92"/>
+    <circle cx="1161" cy="58" r="22" fill="#14264a" opacity="0.35"/>
+
+    <!-- back mountain range (kept low on the left so the text has room) -->
+    <path d="M0 330 L180 292 L300 306 L430 252 L540 264 L700 120 L820 230 L900 180 L1040 260 L1150 200 L1280 250 L1280 360 L0 360 Z" fill="#2c4a7a"/>
+    <g fill="url(#snow)">
+      <path d="M700 120 L743.6 160 L725 152 L712 166 L698 154 L684 165 L655.6 160 Z"/>
+      <path d="M430 252 L462 260 L452 259 L444 265 L433 258 L421 264 L407 262 Z"/>
+      <path d="M900 180 L935 200 L922 196 L912 205 L900 195 L886 204 L868 200 Z"/>
+      <path d="M1150 200 L1189 215 L1175 212 L1165 220 L1152 211 L1138 219 L1122.5 215 Z"/>
+    </g>
+
+    <!-- tennis ball: trajectory, plus a ball that rests at the start of the arc when static -->
+    <path d="M770 160 Q 885 40 1000 120" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="3 8" stroke-linecap="round"/>
+    <g transform="translate(770 160)">
+      <circle r="12" fill="#d7e64a"/>
+      <path d="M-8 -9 Q -2 0 -8 9 M8 -9 Q 2 0 8 9" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+      <animateMotion dur="3.6s" repeatCount="indefinite" calcMode="spline" keyPoints="0;1" keyTimes="0;1" keySplines="0.3 0 0.7 1" path="M0 0 Q 115 -120 230 -40"/>
+    </g>
+
+    <!-- snowy hill with carving track -->
+    <path d="M0 360 L0 322 Q 200 300 420 328 Q 560 272 700 242 Q 780 230 840 268 Q 900 300 960 360 Z" fill="url(#snow)"/>
+    <path d="M700 246 Q 640 268 690 284 Q 735 298 660 314 Q 600 330 640 350" fill="none" stroke="#8ea8cc" stroke-width="2" stroke-dasharray="5 6" stroke-linecap="round"/>
+    <g fill="#1f4d3a">
+      <path d="M548 318 L560 288 L572 318 Z"/><path d="M552 300 L560 280 L568 300 Z"/>
+      <path d="M578 312 L588 286 L598 312 Z"/>
+      <path d="M770 256 L781 228 L792 256 Z"/><path d="M774 240 L781 222 L788 240 Z"/>
+      <path d="M798 266 L807 244 L816 266 Z"/>
+      <path d="M380 334 L390 310 L400 334 Z"/>
+    </g>
+
+    <!-- snowboarder: sits at the top of the track when static -->
+    <g transform="translate(700 246)">
+      <g transform="translate(0,-2) rotate(-12)">
+        <rect x="-12" y="-1.5" width="24" height="3.5" rx="1.75" fill="#ffd27a"/>
+        <path d="M-4 -1.5 L-1 -10 L4 -1.5" fill="none" stroke="#1b2a41" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <line x1="-1" y1="-10" x2="0" y2="-17" stroke="#1b2a41" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M-9 -12 L0 -15 L9 -14" fill="none" stroke="#1b2a41" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="0.5" cy="-21" r="3.6" fill="#e5484d"/>
+      </g>
+      <animateMotion dur="8s" repeatCount="indefinite" path="M0 0 Q -60 22 -10 38 Q 35 52 -40 68 Q -100 84 -60 104"/>
+    </g>
+
+    <!-- golf hill -->
+    <path d="M860 360 Q 980 268 1130 278 Q 1220 284 1280 298 L1280 360 Z" fill="#2f7a4b"/>
+    <path d="M905 360 Q 1005 296 1130 300 Q 1210 304 1280 318 L1280 360 Z" fill="#4f9f66"/>
+    <ellipse cx="1118" cy="292" rx="52" ry="9" fill="#7cc68c"/>
+    <ellipse cx="1131" cy="292" rx="5" ry="2" fill="#123020"/>
+    <line x1="1131" y1="292" x2="1131" y2="222" stroke="#f4f6fa" stroke-width="2.5" stroke-linecap="round"/>
+    <path class="flag" d="M1132 223 L1168 233 L1132 243 Z" fill="#e5484d"/>
+    <circle cx="1084" cy="289" r="4" fill="#ffffff"/>
+
+    <!-- snowfall -->
+    <g>
+      <circle class="flake" cx="40"   cy="20"  r="1.8" style="animation-delay:-1s"/>
+      <circle class="flake" cx="250"  cy="60"  r="2"   style="animation-delay:-3s"/>
+      <circle class="flake" cx="470"  cy="30"  r="1.6" style="animation-delay:-4.5s"/>
+      <circle class="flake" cx="660"  cy="50"  r="1.8" style="animation-delay:-2s"/>
+      <circle class="flake" cx="740"  cy="20"  r="1.4" style="animation-delay:-7s;animation-duration:14s"/>
+      <circle class="flake" cx="830"  cy="40"  r="1.7" style="animation-delay:-5s"/>
+      <circle class="flake" cx="930"  cy="10"  r="1.3" style="animation-delay:-0.5s;animation-duration:15s"/>
+      <circle class="flake" cx="1020" cy="70"  r="1.9" style="animation-delay:-6.5s"/>
+      <circle class="flake" cx="1100" cy="30"  r="1.4" style="animation-delay:-3.5s;animation-duration:13s"/>
+      <circle class="flake" cx="1250" cy="50"  r="1.3" style="animation-delay:-2.5s;animation-duration:14s"/>
+    </g>
+
+    <!-- text -->
+    <rect x="0" y="0" width="680" height="360" fill="url(#shade)"/>
+    <text class="t" x="70" y="112" fill="#ffffff" font-size="54" font-weight="800" letter-spacing="-0.5">Hi, I'm Joseph Ye</text>
+    <rect x="72" y="130" width="44" height="3" rx="1.5" fill="#ffd27a"/>
+    <text class="t" x="72" y="168" fill="#eef3fb" font-size="22" font-weight="600">Computer Science @ Northeastern University</text>
+    <text class="t" x="72" y="199" fill="#b9cbe6" font-size="18">Applied AI · Software Engineering · Simulation</text>
+    <text class="m" x="72" y="236" fill="#ffd27a" font-size="14" letter-spacing="1.5">snowboarding · golf · tennis · photography</text>
+  </g>
+</svg>

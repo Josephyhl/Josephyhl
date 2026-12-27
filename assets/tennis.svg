@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" role="img" aria-label="Tennis card: a blue hard court with a ball bouncing over the net">
+  <defs>
+    <clipPath id="c"><rect width="400" height="260" rx="18"/></clipPath>
+    <style>.t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}</style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="400" height="260" fill="#ffffff"/>
+    <rect width="400" height="162" fill="#3c8d5a"/>
+    <path d="M110 22 L290 22 L360 150 L40 150 Z" fill="#2f6db5"/>
+    <g fill="none" stroke="#ffffff" stroke-width="2">
+      <path d="M110 22 L290 22 L360 150 L40 150 Z"/>
+      <path d="M128 22 L72 150 M272 22 L328 150"/>
+      <path d="M121 52 L279 52 M95 112 L305 112"/>
+      <path d="M200 52 L200 112"/>
+    </g>
+    <rect x="62" y="76" width="276" height="12" fill="#ffffff" opacity=".18"/>
+    <line x1="62" y1="76" x2="338" y2="76" stroke="#ffffff" stroke-width="3"/>
+    <g stroke="#ffffff" stroke-width="1" opacity=".5"><path d="M80 77 L80 88 M110 77 L110 88 M140 77 L140 88 M170 77 L170 88 M200 77 L200 88 M230 77 L230 88 M260 77 L260 88 M290 77 L290 88 M320 77 L320 88"/></g>
+    <line x1="62" y1="88" x2="338" y2="88" stroke="#1b2a41" stroke-width="1.5" opacity=".5"/>
+    <path id="p" d="M300 140 Q 230 10 150 44 Q 120 56 90 30" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="3 6" opacity=".55"/>
+    <g transform="translate(300 140)"><circle r="8" fill="#d7e64a"/><path d="M-5 -6 Q -1 0 -5 6 M5 -6 Q 1 0 5 6" fill="none" stroke="#fff" stroke-width="1.3"/>
+      <animateMotion dur="2.6s" repeatCount="indefinite" path="M0 0 Q -70 -130 -150 -96 Q -180 -84 -210 -110"/></g>
+    <g transform="translate(318 128) rotate(-35)">
+      <ellipse cx="0" cy="0" rx="16" ry="21" fill="none" stroke="#1b2a41" stroke-width="3"/>
+      <path d="M-8 -17 L-8 17 M0 -21 L0 21 M8 -17 L8 17 M-14 -8 L14 -8 M-16 0 L16 0 M-14 8 L14 8" stroke="#1b2a41" stroke-width=".8" opacity=".6"/>
+      <rect x="-3" y="21" width="6" height="22" rx="2" fill="#e5484d"/>
+    </g>
+    <text class="t" x="24" y="196" font-size="22" font-weight="700" fill="#1b2a41">Tennis</text>
+    <text class="t" x="24" y="220" font-size="14" fill="#5a6b85">Serve, rally, repeat</text>
+    <text class="t" x="24" y="242" font-size="13" font-weight="600" fill="#2f6db5">Always up for a hit in Boston</text>
+  </g>
+  <rect x="0.5" y="0.5" width="399" height="259" rx="18" fill="none" stroke="#d0d7de"/>
+</svg>

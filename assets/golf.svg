@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" role="img" aria-label="Golf card: a fairway and green with a waving flag and a ball in flight">
+  <defs>
+    <clipPath id="c"><rect width="400" height="260" rx="18"/></clipPath>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fd8f0"/><stop offset="1" stop-color="#e6f6ee"/></linearGradient>
+    <style>.t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+      .fl{transform-origin:300px 70px;animation:w 1.5s ease-in-out infinite alternate}@keyframes w{from{transform:skewY(-7deg) scaleX(.9)}to{transform:skewY(6deg)}}</style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="400" height="260" fill="#ffffff"/>
+    <rect width="400" height="162" fill="url(#s)"/>
+    <ellipse cx="80" cy="40" rx="34" ry="10" fill="#ffffff" opacity=".85"/><ellipse cx="105" cy="34" rx="22" ry="9" fill="#ffffff" opacity=".85"/>
+    <path d="M0 120 Q 120 84 250 100 Q 330 110 400 96 L400 162 L0 162 Z" fill="#3f8f5a"/>
+    <path d="M0 140 Q 140 108 270 124 Q 340 132 400 122 L400 162 L0 162 Z" fill="#5fae74"/>
+    <path d="M60 162 Q 90 132 150 138 Q 200 142 220 162 Z" fill="#e8d49a"/>
+    <ellipse cx="292" cy="128" rx="60" ry="11" fill="#86cf95"/>
+    <ellipse cx="300" cy="128" rx="5" ry="2" fill="#123020"/>
+    <line x1="300" y1="128" x2="300" y2="58" stroke="#f4f6fa" stroke-width="2.4" stroke-linecap="round"/>
+    <path class="fl" d="M301 59 L338 70 L301 81 Z" fill="#e5484d"/>
+    <path id="p" d="M40 150 Q 160 0 286 124" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="3 7" stroke-linecap="round" opacity=".9"/>
+    <g transform="translate(40 150)"><circle r="5" fill="#ffffff" stroke="#c7ced8"/>
+      <animateMotion dur="3.4s" repeatCount="indefinite" calcMode="spline" keyPoints="0;1" keyTimes="0;1" keySplines="0.2 0 0.6 1" path="M0 0 Q 120 -150 246 -26"/></g>
+    <text class="t" x="24" y="196" font-size="22" font-weight="700" fill="#1b2a41">Golf</text>
+    <text class="t" x="24" y="220" font-size="14" fill="#5a6b85">Fairways, greens, the odd bunker</text>
+    <text class="t" x="24" y="242" font-size="13" font-weight="600" fill="#2f7a4b">Built Golfer to find playing partners</text>
+  </g>
+  <rect x="0.5" y="0.5" width="399" height="259" rx="18" fill="none" stroke="#d0d7de"/>
+</svg>

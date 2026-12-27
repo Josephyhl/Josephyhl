@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" role="img" aria-label="Snowboarding card: a snowy peak with a snowboarder carving down">
+  <defs>
+    <clipPath id="c"><rect width="400" height="260" rx="18"/></clipPath>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fb8f5"/><stop offset="1" stop-color="#dcefff"/></linearGradient>
+    <style>.t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+      .f{fill:#fff;animation:fall 7s linear infinite}@keyframes fall{from{transform:translateY(-10px)}to{transform:translateY(170px)}}</style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="400" height="260" fill="#ffffff"/>
+    <rect width="400" height="162" fill="url(#s)"/>
+    <circle cx="335" cy="42" r="20" fill="#fff3c4"/>
+    <path d="M0 162 L95 82 L150 118 L250 36 L400 150 L400 162 Z" fill="#ffffff"/>
+    <path d="M250 36 L400 150 L400 162 L300 162 Z" fill="#c9dbef"/>
+    <path d="M95 82 L150 118 L120 162 L60 162 Z" fill="#dde8f5"/>
+    <path id="p" d="M252 44 Q 215 70 255 84 Q 292 98 236 116 Q 196 132 228 156" fill="none" stroke="#7d98c0" stroke-width="2" stroke-dasharray="4 5" stroke-linecap="round"/>
+    <g transform="translate(252 44)">
+      <g transform="rotate(-14)">
+        <rect x="-11" y="-1.5" width="22" height="3.2" rx="1.6" fill="#2f6db5"/>
+        <path d="M-4 -1.5 L-1 -9 L4 -1.5" fill="none" stroke="#1b2a41" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <line x1="-1" y1="-9" x2="0" y2="-15" stroke="#1b2a41" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M-8 -11 L0 -13.5 L8 -12.5" fill="none" stroke="#1b2a41" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="0.5" cy="-19" r="3.2" fill="#e5484d"/>
+      </g>
+      <animateMotion dur="5s" repeatCount="indefinite" path="M0 0 Q -37 26 3 40 Q 40 54 -16 72 Q -56 88 -24 112"/>
+    </g>
+    <g fill="#1f4d3a"><path d="M30 162 L42 132 L54 162 Z"/><path d="M58 162 L68 138 L78 162 Z"/><path d="M340 162 L350 140 L360 162 Z"/></g>
+    <circle class="f" cx="40" cy="0" r="1.8"/><circle class="f" cx="120" cy="0" r="1.4" style="animation-delay:-3s"/>
+    <circle class="f" cx="190" cy="0" r="1.8" style="animation-delay:-5s"/><circle class="f" cx="300" cy="0" r="1.5" style="animation-delay:-1.5s"/>
+    <circle class="f" cx="370" cy="0" r="1.6" style="animation-delay:-4s"/>
+    <text class="t" x="24" y="196" font-size="22" font-weight="700" fill="#1b2a41">Snowboarding</text>
+    <text class="t" x="24" y="220" font-size="14" fill="#5a6b85">Fresh powder, first chair, last run</text>
+    <text class="t" x="24" y="242" font-size="13" font-weight="600" fill="#2f6db5">Inspired SlopeAware &amp; Chairlift &amp; Co.</text>
+  </g>
+  <rect x="0.5" y="0.5" width="399" height="259" rx="18" fill="none" stroke="#d0d7de"/>
+</svg>

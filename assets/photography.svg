@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" role="img" aria-label="Photography card: a golden-hour mountain view through a camera viewfinder">
+  <defs>
+    <clipPath id="c"><rect width="400" height="260" rx="18"/></clipPath>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7a76c"/><stop offset=".6" stop-color="#fbd39b"/><stop offset="1" stop-color="#fde9c8"/></linearGradient>
+    <style>.t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+      .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+      .flash{animation:fl 4s ease-out infinite}@keyframes fl{0%,88%{opacity:0}90%{opacity:.85}100%{opacity:0}}
+      .af{transform-origin:300px 72px;animation:af 4s ease-in-out infinite}@keyframes af{0%,60%{transform:scale(1.25);opacity:.5}75%,100%{transform:scale(1);opacity:1}}
+      .rec{animation:bl 1s steps(2) infinite}@keyframes bl{50%{opacity:0}}</style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="400" height="260" fill="#ffffff"/>
+    <rect width="400" height="162" fill="url(#s)"/>
+    <circle cx="300" cy="72" r="22" fill="#fff4d6" opacity=".95"/>
+    <path d="M0 162 L70 96 L120 128 L190 70 L250 120 L300 92 L400 150 L400 162 Z" fill="#8a5a6b" opacity=".75"/>
+    <path d="M0 162 L60 128 L140 146 L230 112 L320 140 L400 124 L400 162 Z" fill="#5b3a55"/>
+    <g fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round">
+      <path d="M22 40 L22 22 L40 22 M360 22 L378 22 L378 40 M378 122 L378 140 L360 140 M40 140 L22 140 L22 122"/>
+    </g>
+    <rect class="af" x="276" y="52" width="48" height="40" rx="3" fill="none" stroke="#7CFC9A" stroke-width="2"/>
+    <circle class="rec" cx="42" cy="38" r="4" fill="#e5484d"/>
+    <text class="m" x="52" y="42" font-size="11" fill="#ffffff">f/2.8  1/500  ISO 100</text>
+    <rect class="flash" width="400" height="162" fill="#ffffff"/>
+    <text class="t" x="24" y="196" font-size="22" font-weight="700" fill="#1b2a41">Photography</text>
+    <text class="t" x="24" y="220" font-size="14" fill="#5a6b85">Golden hour, mountains, people</text>
+    <text class="t" x="24" y="242" font-size="13" font-weight="600" fill="#b4532a">Also wrote a tool to pick the best shot</text>
+  </g>
+  <rect x="0.5" y="0.5" width="399" height="259" rx="18" fill="none" stroke="#d0d7de"/>
+</svg>
