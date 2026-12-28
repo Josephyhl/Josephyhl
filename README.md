@@ -14,20 +14,20 @@ Outside of coding, you'll usually find me snowboarding, playing golf or tennis, 
 
 ### [SlopeAware](https://github.com/Josephyhl/SlopeAware)
 
-A research project on how terrain, road geometry, weather and surface conditions affect simulated winter driving risk.
+A research project on winter driving in mountain areas: where steep grades, curves and stops meet snow and ice, and how likely a given vehicle is to hit a traction, braking, cornering or hill-start limit.
 
 <p>
   <a href="https://github.com/Josephyhl/SlopeAware"><img src="https://raw.githubusercontent.com/Josephyhl/SlopeAware/main/frontend/screenshots/desktop-analysis.jpg" alt="SlopeAware route analysis: a winter route near Stowe, Vermont, colored by simulated difficulty, with an elevation profile" width="49%"></a>
-  <a href="https://github.com/Josephyhl/SlopeAware"><img src="https://raw.githubusercontent.com/Josephyhl/SlopeAware/main/frontend/screenshots/desktop-compare.jpg" alt="SlopeAware vehicle comparison: simulated exceedance for each drivetrain and tire combination, with the route's ice profile" width="49%"></a>
+  <a href="https://github.com/Josephyhl/SlopeAware"><img src="https://raw.githubusercontent.com/Josephyhl/SlopeAware/main/frontend/screenshots/desktop-live-analysis.jpg" alt="SlopeAware live analysis of a route from Lincoln to Warren, Vermont, with lidar terrain, estimated surface condition and the elevation profile" width="49%"></a>
 </p>
 
-- Built a Monte Carlo simulator covering synthetic roads and terrain, weather, snow and ice on the road surface, tire–road friction and vehicle dynamics. Each scenario runs 2,000 trials.
-- Trained an XGBoost surrogate on 30,000 simulated scenarios from 6,000 synthetic roads. On a held-out test split grouped by road it reaches **R² 0.981** and runs about **71× faster** than the simulator with prepared inputs.
-- Added real routes from OpenStreetMap through Nominatim and OSRM, plus a React and MapLibre demo planner.
+- **Real-data pipeline.** A FastAPI backend analyzes US routes of up to 500 km. It combines OSRM routing, USGS 3DEP lidar elevation, OpenStreetMap road attributes matched to the route, and NWS and Open-Meteo weather, then reconstructs the road surface hour by hour.
+- **Simulation and ML.** A Monte Carlo simulator of tire–road friction, snow resistance and vehicle dynamics labels 50,000 scenarios on real and synthetic roads. An XGBoost surrogate approximates it: the released model scores **R² 0.981** on a held-out test split and runs about **71× faster** than the simulator.
+- **Checked against reality where possible.** I verified the physics independently from first principles and compared two winters of hourly output with 15 road-weather sensors. Pavement temperature is within about 2.6–2.9 °C (MAE), but detection of snow and ice states is poor, so the app presents surfaces as untreated-road scenarios.
 
-<sub>All results measure agreement with the simulator. Nothing has been validated against real-world driving data, and it is not a safety tool.</sub>
+<sub>Risk values are simulated limit exceedance, not crash or accessibility probabilities. No public data shows whether real vehicles got through, so accessibility itself is not validated.</sub>
 
-**Stack:** Python · XGBoost · scikit-learn · pandas · GeoPandas · Shapely · rasterio · React · TypeScript · MapLibre GL
+**Stack:** Python · FastAPI · XGBoost · scikit-learn · pandas · GeoPandas · Shapely · rasterio · React · TypeScript · MapLibre GL
 
 ### [Golfer](https://github.com/Josephyhl/Golfer-Golf-Partner-Finder) · [live demo](https://golfer-partner-finder.fly.dev)
 
@@ -55,10 +55,16 @@ A small information retrieval study: given a question in Chinese, find relevant 
 
 ### [Chairlift & Co.](https://github.com/Josephyhl/ChairliftAndCo) · *in development*
 
-A ski resort management simulation in Unity, built milestone by milestone.
+A ski resort management game in Unity where every skier is a simulated guest.
 
-- So far: a deterministic simulation clock, a procedurally generated mountain with forests, and a trail tool that lets you draw runs, measure their pitch, rate their difficulty, price them and build them. Chairlifts come next.
-- The simulation core is plain C# with no engine dependency, kept separate from the Unity layer. More than 400 automated EditMode and PlayMode tests check it, including the assembly boundaries.
+<p>
+  <a href="https://github.com/Josephyhl/ChairliftAndCo"><img src="https://raw.githubusercontent.com/Josephyhl/ChairliftAndCo/main/docs/images/trail-map.jpg" alt="Chairlift and Co. demo resort from above, with five lifts and every trail colored by difficulty" width="49%"></a>
+  <a href="https://github.com/Josephyhl/ChairliftAndCo"><img src="https://raw.githubusercontent.com/Josephyhl/ChairliftAndCo/main/docs/images/follow-a-guest.jpg" alt="Chairlift and Co. camera following a skier down a blue run, with the guest's mood, energy, money and last decision" width="49%"></a>
+</p>
+
+- **Playable management loop.** Build lifts, trails and buildings on a procedurally generated mountain, set prices, run the day at four speeds, read the accounts, borrow and expand.
+- **Agent-based guests.** Each guest has a mood, energy, appetite, budget and a reason for every choice. Their spending and each facility's costs feed the daily accounts.
+- **Engineering.** The simulation core is plain C#, separate from the Unity layer. About 670 automated EditMode and PlayMode tests run from a batch verification script. Calendar, weather, snow and saved games are still to come.
 
 **Stack:** C# · Unity 6 · URP
 
@@ -83,7 +89,7 @@ A ski resort management simulation in Unity, built milestone by milestone.
 | **Languages** | Python, Java, TypeScript, JavaScript, C#, SQL |
 | **ML & data** | scikit-learn, XGBoost, NumPy, pandas |
 | **Geospatial & simulation** | GeoPandas, Shapely, rasterio, MapLibre GL, Unity |
-| **Web** | React, Node.js, Vite, Tailwind CSS |
+| **Web** | React, Node.js, FastAPI, Vite, Tailwind CSS |
 | **Tools** | Git, GitHub Actions, Docker, SQLite, pytest |
 
 ## 🏂 Off the keyboard
