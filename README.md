@@ -42,7 +42,7 @@ A ski resort management game in Unity where every skier is a simulated guest.
 
 **Stack:** C# · Unity 6 · URP
 
-### [SlopeAware](https://github.com/Josephyhl/SlopeAware)
+### [SlopeAware](https://github.com/Josephyhl/SlopeAware) · *in development*
 
 A research project on winter driving in mountain areas: where steep grades, curves and stops meet snow and ice, and how likely a given vehicle is to hit a traction, braking, cornering or hill-start limit.
 
