@@ -12,6 +12,36 @@ Outside of coding, you'll usually find me snowboarding, playing golf or tennis, 
 
 ## 🏔️ Featured projects
 
+### [Golfer](https://github.com/Josephyhl/Golfer-Golf-Partner-Finder) · [live demo](https://golfer-partner-finder.fly.dev)
+
+A map-based web app for finding golf partners: browse nearby courses, post or join rounds with open spots, message the host and log your score.
+
+<p>
+  <a href="https://golfer-partner-finder.fly.dev"><img src="https://raw.githubusercontent.com/Josephyhl/Golfer-Golf-Partner-Finder/main/docs/screenshots/home.jpg" alt="Golfer home page: a map of Greater Boston golf courses with the nearby rounds list" width="49%"></a>
+  <a href="https://golfer-partner-finder.fly.dev"><img src="https://raw.githubusercontent.com/Josephyhl/Golfer-Golf-Partner-Finder/main/docs/screenshots/round.jpg" alt="Golfer round details: course map, players, spots left and buttons to leave or message the host" width="49%"></a>
+</p>
+
+- Wrote the backend on Node's built-in HTTP server and SQLite with no web framework. Transactions and unique indexes keep two players from taking the last spot at the same time.
+- Loads golf courses from OpenStreetMap as the map moves and caches them in SQLite. The app has argon2id passwords, hashed session cookies and a strict Content Security Policy, and runs in English and Chinese.
+- 19 end-to-end tests run on GitHub Actions. It ships as a Docker image on Fly.io.
+
+**Stack:** JavaScript · Node.js · SQLite · MapLibre GL · Docker · Fly.io · GitHub Actions
+
+### [Chairlift & Co.](https://github.com/Josephyhl/ChairliftAndCo) · *in development*
+
+A ski resort management game in Unity where every skier is a simulated guest.
+
+<p>
+  <a href="https://github.com/Josephyhl/ChairliftAndCo"><img src="https://raw.githubusercontent.com/Josephyhl/ChairliftAndCo/main/docs/images/trail-map.jpg" alt="Chairlift and Co. demo resort from above, with five lifts and every trail colored by difficulty" width="49%"></a>
+  <a href="https://github.com/Josephyhl/ChairliftAndCo"><img src="https://raw.githubusercontent.com/Josephyhl/ChairliftAndCo/main/docs/images/follow-a-guest.jpg" alt="Chairlift and Co. camera following a skier down a blue run, with the guest's mood, energy, money and last decision" width="49%"></a>
+</p>
+
+- **Playable management loop.** Build lifts, trails and buildings on a procedurally generated mountain, set prices, run the day at four speeds, read the accounts, borrow and expand.
+- **Agent-based guests.** Each guest has a mood, energy, appetite, budget and a reason for every choice. Their spending and each facility's costs feed the daily accounts.
+- **Engineering.** The simulation core is plain C#, separate from the Unity layer. About 670 automated EditMode and PlayMode tests run from a batch verification script. Calendar, weather, snow and saved games are still to come.
+
+**Stack:** C# · Unity 6 · URP
+
 ### [SlopeAware](https://github.com/Josephyhl/SlopeAware)
 
 A research project on winter driving in mountain areas: where steep grades, curves and stops meet snow and ice, and how likely a given vehicle is to hit a traction, braking, cornering or hill-start limit.
@@ -29,21 +59,6 @@ A research project on winter driving in mountain areas: where steep grades, curv
 
 **Stack:** Python · FastAPI · XGBoost · scikit-learn · pandas · GeoPandas · Shapely · rasterio · React · TypeScript · MapLibre GL
 
-### [Golfer](https://github.com/Josephyhl/Golfer-Golf-Partner-Finder) · [live demo](https://golfer-partner-finder.fly.dev)
-
-A map-based web app for finding golf partners: browse nearby courses, post or join rounds with open spots, message the host and log your score.
-
-<p>
-  <a href="https://golfer-partner-finder.fly.dev"><img src="https://raw.githubusercontent.com/Josephyhl/Golfer-Golf-Partner-Finder/main/docs/screenshots/home.jpg" alt="Golfer home page: a map of Greater Boston golf courses with the nearby rounds list" width="49%"></a>
-  <a href="https://golfer-partner-finder.fly.dev"><img src="https://raw.githubusercontent.com/Josephyhl/Golfer-Golf-Partner-Finder/main/docs/screenshots/round.jpg" alt="Golfer round details: course map, players, spots left and buttons to leave or message the host" width="49%"></a>
-</p>
-
-- Wrote the backend on Node's built-in HTTP server and SQLite with no web framework. Transactions and unique indexes keep two players from taking the last spot at the same time.
-- Loads golf courses from OpenStreetMap as the map moves and caches them in SQLite. The app has argon2id passwords, hashed session cookies and a strict Content Security Policy, and runs in English and Chinese.
-- 19 end-to-end tests run on GitHub Actions. It ships as a Docker image on Fly.io.
-
-**Stack:** JavaScript · Node.js · SQLite · MapLibre GL · Docker · Fly.io · GitHub Actions
-
 ### [Cross-Language Python Tutorial Retrieval](https://github.com/Josephyhl/cs4220-Hanlin-Ye)
 
 A small information retrieval study: given a question in Chinese, find relevant Python tutorial passages in English and Chinese.
@@ -52,21 +67,6 @@ A small information retrieval study: given a question in Chinese, find relevant 
 - Expanding each Chinese query with its English translation raised **nDCG@10 from 0.456 to 0.539** over 15 queries and 246 manually judged query–passage pairs.
 
 **Stack:** Python · rank-bm25 · jieba · Beautiful Soup
-
-### [Chairlift & Co.](https://github.com/Josephyhl/ChairliftAndCo) · *in development*
-
-A ski resort management game in Unity where every skier is a simulated guest.
-
-<p>
-  <a href="https://github.com/Josephyhl/ChairliftAndCo"><img src="https://raw.githubusercontent.com/Josephyhl/ChairliftAndCo/main/docs/images/trail-map.jpg" alt="Chairlift and Co. demo resort from above, with five lifts and every trail colored by difficulty" width="49%"></a>
-  <a href="https://github.com/Josephyhl/ChairliftAndCo"><img src="https://raw.githubusercontent.com/Josephyhl/ChairliftAndCo/main/docs/images/follow-a-guest.jpg" alt="Chairlift and Co. camera following a skier down a blue run, with the guest's mood, energy, money and last decision" width="49%"></a>
-</p>
-
-- **Playable management loop.** Build lifts, trails and buildings on a procedurally generated mountain, set prices, run the day at four speeds, read the accounts, borrow and expand.
-- **Agent-based guests.** Each guest has a mood, energy, appetite, budget and a reason for every choice. Their spending and each facility's costs feed the daily accounts.
-- **Engineering.** The simulation core is plain C#, separate from the Unity layer. About 670 automated EditMode and PlayMode tests run from a batch verification script. Calendar, weather, snow and saved games are still to come.
-
-**Stack:** C# · Unity 6 · URP
 
 <details>
 <summary><b>More projects</b></summary>
